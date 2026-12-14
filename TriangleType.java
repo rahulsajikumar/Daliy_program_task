@@ -1,4 +1,4 @@
-// 8). Write a Java program to determine the type of triangle (Equilateral, Isosceles or Scalene) based on its three sides. using java program
+// 8). Write a Java program to determine the type of triangle (Equilateral, Isosceles or Scalene) based on its three sides.
 
 
 import java.util.Scanner;
