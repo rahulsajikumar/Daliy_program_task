@@ -1,4 +1,4 @@
-// 7. Search for a given number in an array and display its position if found. using java program code
+// 7. Search for a given number in an array and display its position if found. 
 
 import java.util.Scanner;
 class SearchPosition{
