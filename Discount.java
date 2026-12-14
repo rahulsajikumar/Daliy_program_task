@@ -1,4 +1,4 @@
-// 9).Calculate the final price of a product after applying a given discount percentage.using java program code
+// 9).Calculate the final price of a product after applying a given discount percentage.
 
 import java.util.Scanner;
 
