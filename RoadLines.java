@@ -1,15 +1,10 @@
-
-// Parent class
-class Vehicle {
-
-    void start() {
-        System.out.println("Vehicle is starting");
-    }
-}
-
 // 4. Create a parent class Vehicle and child classes Bike and Car to demonstrate inheritance
 
-
+class Vehicle {
+void start() {
+System.out.println("Vehicle is starting");
+}
+}
 class Bike extends Vehicle {
 void bikeDetails() {
 System.out.println("Bike has two wheels");
